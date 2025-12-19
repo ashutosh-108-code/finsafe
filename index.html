@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinSafe AI | AI Financial Decision Safety Assistant</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Skip to Main Content - Accessibility -->
+    <a href="#mainContent" class="skip-to-main">Skip to main content</a>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Header with Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-shield-alt logo-icon"></i>
+                    <span>FinSafe AI</span>
+                </a>
+                
+                <div class="nav-links" id="navLinks">
+                    <a href="#home" class="nav-link active" data-page="home">Home</a>
+                    <a href="#checker" class="nav-link" data-page="checker">Decision Checker</a>
+                    <a href="#scam" class="nav-link" data-page="scam">Scam Checker</a>
+                    <a href="#learn" class="nav-link" data-page="learn">Learn & Explain</a>
+                </div>
+                
+                <div class="nav-right">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="mainContent">
+        <!-- Home Page -->
+        <section id="homePage" class="page">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <div class="hero-badge">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Your Financial Seatbelt</span>
+                        </div>
+                        <h1 class="hero-title">
+                            Stop Bad Money Decisions 
+                            <span class="highlight">Before They Happen</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            An AI-powered financial safety assistant for students and first-time earners
+                        </p>
+                        
+                        <div class="hero-cta">
+                            <a href="#checker" class="btn btn-primary btn-large pulse-animation" data-page="checker">
+                                <i class="fas fa-search"></i>
+                                Check My Decision Now
+                            </a>
+                            <div class="trust-badges">
+                                <div class="trust-badge">
+                                    <i class="fas fa-bolt"></i>
+                                    <span>Instant Analysis</span>
+                                </div>
+                                <div class="trust-badge">
+                                    <i class="fas fa-lock"></i>
+                                    <span>100% Private</span>
+                                </div>
+                                <div class="trust-badge">
+                                    <i class="fas fa-chart-line"></i>
+                                    <span>AI-Powered</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-floating-card">
+                            <div class="floating-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <p>"85% of users avoided financial mistakes using our tool"</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Why It Matters Section -->
+            <section class="why-section">
+                <div class="container">
+                    <h2 class="section-title">Why This Matters</h2>
+                    <p class="section-subtitle">Financial mistakes early in your career can have long-lasting consequences. Our tool helps you avoid common pitfalls.</p>
+                    
+                    <div class="card-grid">
+                        <div class="card feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3>Students Are Vulnerable</h3>
+                            <p>Many students face financial decisions for the first time without proper guidance, leading to costly mistakes.</p>
+                        </div>
+                        
+                        <div class="card feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3>Early Habits Matter</h3>
+                            <p>Financial habits formed early in your career can determine your long-term financial health and stability.</p>
+                        </div>
+                        
+                        <div class="card feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-exclamation-triangle"></i>
+                            </div>
+                            <h3>Scams Are Everywhere</h3>
+                            <p>Young earners are often targeted by sophisticated financial scams through SMS, email, and social media.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tips Carousel -->
+            <section class="container">
+                <div class="tips-carousel">
+                    <h3><i class="fas fa-lightbulb"></i> Quick Financial Tips</h3>
+                    <div class="carousel-container">
+                        <div class="carousel-slide active">
+                            <div class="tip-card">
+                                <i class="fas fa-piggy-bank"></i>
+                                <p>Always save 20% of your income before spending</p>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="tip-card">
+                                <i class="fas fa-credit-card"></i>
+                                <p>Keep credit card utilization below 30%</p>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="tip-card">
+                                <i class="fas fa-umbrella"></i>
+                                <p>Build an emergency fund covering 6 months of expenses</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-controls">
+                        <button class="carousel-btn prev"><i class="fas fa-chevron-left"></i></button>
+                        <div class="carousel-dots">
+                            <span class="dot active"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                        <button class="carousel-btn next"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- How It Works Section -->
+            <section class="how-section">
+                <div class="container">
+                    <h2 class="section-title">How It Works</h2>
+                    <p class="section-subtitle">Three simple steps to protect yourself from financial mistakes</p>
+                    
+                    <div class="steps-container">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <h3>Enter Your Details</h3>
+                            <p>Input your income, expenses, and the financial decision you're considering.</p>
+                        </div>
+                        
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <h3>Get Risk Assessment</h3>
+                            <p>Our AI analyzes your data and gives you a clear safety rating with explanation.</p>
+                        </div>
+                        
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <h3>Make Safe Choices</h3>
+                            <p>Receive personalized alternatives and learn how to improve your financial decisions.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- Decision Safety Checker Page -->
+        <section id="checkerPage" class="page" style="display: none;">
+            <div class="container page-content">
+                <div class="page-header">
+                    <h1 class="section-title">Decision Safety Checker</h1>
+                    <p class="section-subtitle">Check if your financial decision is safe before you commit</p>
+                </div>
+                
+                <!-- Progress Tracker -->
+                <div class="progress-tracker">
+                    <h4><i class="fas fa-chart-line"></i> Your Financial Journey</h4>
+                    <div class="progress-stats">
+                        <div class="stat">
+                            <div class="stat-value" id="checksCount">0</div>
+                            <div class="stat-label">Decisions Checked</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value" id="safeDecisions">0</div>
+                            <div class="stat-label">Safe Choices</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value" id="moneySaved">₹0</div>
+                            <div class="stat-label">Potentially Saved</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="decision-container">
+                    <!-- Input Form Column -->
+                    <div class="input-section">
+                        <h2><i class="fas fa-edit"></i> Enter Your Details</h2>
+                        
+                        <div class="card">
+                            <form id="decisionForm">
+                                <div class="form-group">
+                                    <label for="income">Monthly Income (₹)</label>
+                                    <input type="number" id="income" class="form-control" placeholder="e.g., 30000" min="0" required>
+                                    <div class="guidance-text" id="incomeGuidance">
+                                        <i class="fas fa-info-circle"></i>
+                                        <span>Enter your take-home monthly income</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="expenses">Monthly Expenses (₹)</label>
+                                    <input type="number" id="expenses" class="form-control" placeholder="e.g., 15000" min="0" required>
+                                    <div class="guidance-text" id="expensesGuidance">
+                                        <i class="fas fa-info-circle"></i>
+                                        <span>Include rent, food, transport, and other regular expenses</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="decisionType">Decision Type</label>
+                                    <select id="decisionType" class="form-control" required>
+                                        <option value="">Select a decision type</option>
+                                        <option value="loan">Personal Loan</option>
+                                        <option value="emi">EMI Purchase</option>
+                                        <option value="credit">Credit Card</option>
+                                        <option value="subscription">Subscription</option>
+                                        <option value="investment">Investment</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="amount">Amount (₹)</label>
+                                        <input type="number" id="amount" class="form-control" placeholder="e.g., 50000" min="0" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="emi">Monthly EMI (₹)</label>
+                                        <input type="number" id="emi" class="form-control" placeholder="e.g., 2500" min="0">
+                                        <div class="guidance-text" id="emiIndicator"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="interest">Interest Rate (%) <span class="text-light">(Optional)</span></label>
+                                    <input type="number" id="interest" class="form-control" placeholder="e.g., 12" min="0" max="100" step="0.1">
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                                    <i class="fas fa-shield-alt"></i> Check Risk
+                                </button>
+                            </form>
+                            
+                            <!-- Loading Spinner -->
+                            <div class="loading-spinner" id="formLoading">
+                                <div class="spinner"></div>
+                                <p>Analyzing your decision...</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Results Column - FIXED -->
+                    <div class="result-section">
+                        <h2><i class="fas fa-chart-pie"></i> Risk Analysis</h2>
+                        
+                        <div class="card result-panel">
+                            <!-- Empty State -->
+                            <div id="emptyResult" class="empty-state">
+                                <i class="fas fa-chart-bar"></i>
+                                <h3>No Analysis Yet</h3>
+                                <p>Fill out the form and click "Check Risk" to see your personalized financial safety analysis.</p>
+                            </div>
+                            
+                            <!-- Results Container - Only shown after calculation -->
+                            <div id="resultsContainer" class="results-container" style="display: none;">
+                                <!-- Risk Header -->
+                                <div class="risk-header">
+                                    <div class="risk-badge" id="riskBadge">
+                                        <i class="fas fa-check-circle"></i>
+                                        <span id="riskLevel">Safe</span>
+                                    </div>
+                                    
+                                    <div class="risk-score-display">
+                                        <div>
+                                            <div class="score-value" id="riskScore">25</div>
+                                            <div class="score-label">Risk Score (0-100)</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Enhanced Risk Meter -->
+                                <div class="risk-meter-container">
+                                    <div class="enhanced-risk-meter">
+                                        <div class="meter-labels">
+                                            <span>Safe</span>
+                                            <span>Risky</span>
+                                            <span>Danger</span>
+                                        </div>
+                                        <div class="meter-bar-container">
+                                            <div class="meter-bar"></div>
+                                            <div class="meter-needle" id="meterNeedle"></div>
+                                        </div>
+                                        <div class="meter-marker" style="left: 30%">30%</div>
+                                        <div class="meter-marker" style="left: 40%">40%</div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Financial Health Score -->
+                                <div class="health-score-card">
+                                    <div class="score-header">
+                                        <h4><i class="fas fa-heartbeat"></i> Financial Health Score</h4>
+                                        <div class="score-circle" id="scoreCircle" data-score="72">
+                                            <svg width="80" height="80" viewBox="0 0 100 100">
+                                                <circle cx="50" cy="50" r="45" fill="none" stroke="#e5e7eb" stroke-width="8"/>
+                                                <circle id="scoreCircleFill" cx="50" cy="50" r="45" fill="none" stroke="#10b981" stroke-width="8" 
+                                                        stroke-dasharray="283" stroke-dashoffset="79" stroke-linecap="round"/>
+                                            </svg>
+                                            <div class="score-value" id="healthScore">72</div>
+                                        </div>
+                                    </div>
+                                    <div class="score-breakdown">
+                                        <div class="breakdown-item">
+                                            <span>EMI Load</span>
+                                            <div class="progress-bar">
+                                                <div class="progress-fill" id="emiLoadBar" style="width: 45%; background: var(--safe-color);"></div>
+                                            </div>
+                                            <span id="emiLoadValue">45%</span>
+                                        </div>
+                                        <div class="breakdown-item">
+                                            <span>Savings Rate</span>
+                                            <div class="progress-bar">
+                                                <div class="progress-fill" id="savingsRateBar" style="width: 25%; background: var(--risky-color);"></div>
+                                            </div>
+                                            <span id="savingsRateValue">25%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Explanation Card -->
+                                <div class="result-card">
+                                    <h3><i class="fas fa-info-circle"></i> Explanation</h3>
+                                    <p id="riskExplanation">Based on your income and expenses, this EMI represents 15% of your disposable income, which is within safe limits.</p>
+                                </div>
+                                
+                                <!-- Alternative Card -->
+                                <div class="result-card alternative-card">
+                                    <h3><i class="fas fa-lightbulb"></i> Safer Alternative</h3>
+                                    <p id="alternativeSuggestion">Consider reducing the EMI amount by extending the loan tenure or making a larger down payment to further reduce financial strain.</p>
+                                </div>
+                                
+                                <!-- Action Buttons -->
+                                <div style="display: flex; gap: 12px; margin-top: 16px;">
+                                    <button class="btn btn-secondary" onclick="copyResultsToClipboard()" style="flex: 1;">
+                                        <i class="fas fa-copy"></i> Copy Results
+                                    </button>
+                                    <button class="btn btn-secondary" onclick="shareResults()" style="flex: 1;">
+                                        <i class="fas fa-share-alt"></i> Share
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scam Message Checker Page -->
+        <section id="scamPage" class="page" style="display: none;">
+            <div class="container page-content">
+                <div class="page-header">
+                    <h1 class="section-title">Scam Message Checker</h1>
+                    <p class="section-subtitle">Paste suspicious messages to check if they're likely scams</p>
+                </div>
+                
+                <div class="scam-checker-container">
+                    <div class="card">
+                        <div class="form-group">
+                            <label for="messageInput">Paste SMS / WhatsApp / Email Text</label>
+                            <textarea id="messageInput" class="message-input" placeholder="Paste the suspicious message here..."></textarea>
+                        </div>
+                        
+                        <button id="analyzeMessageBtn" class="btn btn-primary" style="width: 100%; margin-bottom: 32px;">
+                            <i class="fas fa-search"></i> Analyze Message
+                        </button>
+                        
+                        <div id="scamResult" class="scam-result">
+                            <div class="scam-verdict">
+                                <div class="verdict-badge" id="verdictBadge">Likely Scam</div>
+                                <h3 id="verdictText">This message is likely a financial scam</h3>
+                            </div>
+                            
+                            <div class="result-card">
+                                <h3><i class="fas fa-exclamation-circle"></i> Explanation</h3>
+                                <p id="scamExplanation">This message contains several red flags commonly found in financial scams: urgency, requesting personal information, and too-good-to-be-true offers.</p>
+                            </div>
+                            
+                            <div class="result-card">
+                                <h3><i class="fas fa-shield-alt"></i> Safety Tips</h3>
+                                <ul id="safetyTips" style="padding-left: 20px;">
+                                    <li>Never share personal or financial information via SMS or WhatsApp</li>
+                                    <li>Verify any claims directly with your bank or financial institution</li>
+                                    <li>Avoid clicking on links in unsolicited messages</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div id="scamExamples" style="margin-top: 40px;">
+                            <h3 style="margin-bottom: 16px;"><i class="fas fa-vial"></i> Try These Examples</h3>
+                            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+                                <button class="btn btn-secondary example-btn" data-example="1">Example 1: Bank Offer</button>
+                                <button class="btn btn-secondary example-btn" data-example="2">Example 2: Investment</button>
+                                <button class="btn btn-secondary example-btn" data-example="3">Example 3: Urgent Alert</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learn & Explain Page -->
+        <section id="learnPage" class="page" style="display: none;">
+            <div class="container page-content">
+                <div class="page-header">
+                    <h1 class="section-title">Learn & Explain</h1>
+                    <p class="section-subtitle">Get simple explanations for common financial questions</p>
+                </div>
+                
+                <div class="learn-container">
+                    <div class="search-container">
+                        <div class="search-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <input type="text" id="financeSearch" class="search-input" placeholder="Ask a finance question (e.g., What is EMI? Why are credit cards risky?)">
+                    </div>
+                    
+                    <h2 style="margin-bottom: 24px;">Frequently Asked Questions</h2>
+                    
+                    <div class="faq-grid">
+                        <!-- FAQ cards will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <div class="mobile-bottom-nav">
+        <a href="#home" class="nav-item active" data-page="home">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="#checker" class="nav-item" data-page="checker">
+            <i class="fas fa-calculator"></i>
+            <span>Check</span>
+        </a>
+        <a href="#scam" class="nav-item" data-page="scam">
+            <i class="fas fa-shield-alt"></i>
+            <span>Scam</span>
+        </a>
+        <a href="#learn" class="nav-item" data-page="learn">
+            <i class="fas fa-book"></i>
+            <span>Learn</span>
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>FinSafe AI</span>
+                    </div>
+                    <p>An AI-powered financial safety assistant for students and first-time earners. Part of the Imagine Cup project.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home" data-page="home">Home</a></li>
+                        <li><a href="#checker" data-page="checker">Decision Checker</a></li>
+                        <li><a href="#scam" data-page="scam">Scam Checker</a></li>
+                        <li><a href="#learn" data-page="learn">Learn & Explain</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#" onclick="showToast('Financial literacy resources coming soon!', 'info')">Financial Literacy</a></li>
+                        <li><a href="#" onclick="showToast('Budgeting tools coming soon!', 'info')">Budgeting Tools</a></li>
+                        <li><a href="#" onclick="showToast('Scam prevention guide coming soon!', 'info')">Scam Prevention</a></li>
+                        <li><a href="#" onclick="showToast('Student finance guide coming soon!', 'info')">Student Finance</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2023 AI Financial Decision Safety Assistant | Imagine Cup Project | For demonstration purposes only</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js">
+       
+    </script>
+</body>
+</html>
